@@ -1,3 +1,8 @@
 # Welcome to the static-page wiki!
 ## Welcome to the static-page wiki!
 ### Welcome to the static-page wiki!
+
+*italic*
+**bold**
+~~취소선~~
+<u>밑줄</u>
